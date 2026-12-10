@@ -64,7 +64,7 @@
 </div>
 
 ```powershell
-git clone <repository URL>
+git clone https://github.com/MahmoudSamirEbeid/airpods-bluetooth-finder.git
 cd airpods-bluetooth-finder
 python -m pip install -r requirements.txt
 ```
