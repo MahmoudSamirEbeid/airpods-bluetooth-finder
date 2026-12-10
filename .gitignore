@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# live logs contain real Bluetooth addresses - never commit them
+/captures/
+/finder-err.txt

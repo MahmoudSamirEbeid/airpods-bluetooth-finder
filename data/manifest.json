@@ -1,0 +1,71 @@
+{
+  "dataset": "airpods-bluetooth-finder anonymized captures",
+  "version": "1.0.0",
+  "recorded": "2026-12",
+  "anonymizer": "tools/anonymize_captures.py",
+  "files": [
+    {
+      "file": "01-validate-passive-45s.jsonl.gz",
+      "sha256": "bd526d4eeb0f3a53e96da20ec714d36fd2ea35dc2b20b6e8f54bed549c02aac6",
+      "bytes": 1510,
+      "records": 177,
+      "record_kinds": {
+        "raw": 177
+      },
+      "duration_s": 45.0,
+      "approx_start_min_after_first_capture": 0.0,
+      "description": "45-s passive validation scan (raw WinRT watcher)"
+    },
+    {
+      "file": "02-long-passive-25min.jsonl.gz",
+      "sha256": "d28c7cd602ad7b48c8840fa69b42326b671cb0413c7ecbc754c255a6c14e762e",
+      "bytes": 50740,
+      "records": 7291,
+      "record_kinds": {
+        "raw": 7291
+      },
+      "duration_s": 1499.4,
+      "approx_start_min_after_first_capture": 1.1,
+      "description": "25-min passive capture; last ~5 min overlap an apartment walk (bleak-based logger)"
+    },
+    {
+      "file": "03-monitor-validate.jsonl.gz",
+      "sha256": "52b1f9dfa0c8065f085ec9bac6b64f95e4389b0dcbdbdfe357df0bc531f4a95c",
+      "bytes": 334,
+      "records": 19,
+      "record_kinds": {
+        "raw": 19
+      },
+      "duration_s": 15.0,
+      "approx_start_min_after_first_capture": 5.3,
+      "description": "live RSSI monitor validation on a nearby phone's NearbyInfo frames"
+    },
+    {
+      "file": "04-diagnostic-session.jsonl.gz",
+      "sha256": "1aaef594cda17539979d47d1ef792e3f3e7759b25dc687745885ee11d59eced4",
+      "bytes": 55672,
+      "records": 8010,
+      "record_kinds": {
+        "marker": 7,
+        "raw": 5957,
+        "bleak": 2046
+      },
+      "duration_s": 1154.8,
+      "approx_start_min_after_first_capture": 33.3,
+      "description": "guided diagnostic with the reference AirPods 5: raw watcher + bleak pipeline + step markers"
+    },
+    {
+      "file": "05-finder-session.jsonl.gz",
+      "sha256": "079101c5c644ff5106d906a8004ebec2441cd4d5e2fb9f0234f44b4c29758e33",
+      "bytes": 9153,
+      "records": 1279,
+      "record_kinds": {
+        "raw": 1272,
+        "classic": 7
+      },
+      "duration_s": 659.5,
+      "approx_start_min_after_first_capture": 57.1,
+      "description": "final finder session: raw watcher + Classic page-probe results"
+    }
+  ]
+}
